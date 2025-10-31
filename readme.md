@@ -102,7 +102,7 @@ flowchart TD
 
 ```bash
 # Clone the repository
-git clone https://github.com/akhilduddi/drs-welfare.git
+git clone https://github.com/akhilduddi/Doctors-welfare.git
 
 # Backend setup
 cd backend
